@@ -16,10 +16,6 @@ K5
 A2B1C1A1
 */
 
-
-import java.io.*;
-import java.util.*;
-
 public class StringCompression {
 
 	static String compress(String str) {

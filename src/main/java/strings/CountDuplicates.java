@@ -9,7 +9,7 @@
 import java.util.Map;
 import java.util.HashMap;
 
-public class CountingDuplicates {
+public class CountDuplicates {
 
 	public static void main(String args[])
 	{
